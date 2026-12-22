@@ -15,7 +15,7 @@ data/
   links.json  # shared shortlink source
 ```
 
-The previous Go Pulumi implementation is archived under `legacy/pulumi-go/`, and the previous Next.js/MDX implementation is archived under `legacy/next/` during the migration. It is not used by any build or deployment. Delete that directory after the new sites have been verified.
+The previous Next.js/MDX implementation is archived under `legacy/next/` during the migration. It is not used by any build or deployment. Delete that directory after the new sites have been verified.
 
 ## Local development
 
